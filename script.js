@@ -128,7 +128,7 @@ site.services.forEach(function (group) {
     // "Hi! I'd like to book: <service name>" already typed
     var bookUrl = whatsappLink(site.serviceMessage + item.name);
     servicesHtml += "<li>" +
-      '<a class="service-link" href="' + bookUrl + '" target="_blank" rel="noopener">' +
+      '<a class="service-link" data-service="' + item.name + '" href="' + bookUrl + '" target="_blank" rel="noopener">' +
       '<div class="service-row">' +
         '<span class="service-name">' + item.name +
           (item.popular ? ' <span class="badge">Popular</span>' : "") +
@@ -212,3 +212,30 @@ byId("instagram-handle").textContent = "@" + site.instagramHandle;
 /* ---------- 7. Footer ---------- */
 byId("footer-name").textContent = site.name;
 byId("year").textContent = new Date().getFullYear();
+
+/* ---------- 8. Good to know (FAQ) ---------- */
+/* Each question opens and closes when tapped (no JavaScript needed for that). */
+var faq = site.faq || [];
+byId("faq-list").innerHTML = faq.map(function (item) {
+  return '<details class="faq-item"><summary>' + item.q + "</summary><p>" + item.a + "</p></details>";
+}).join("");
+byId("faq").hidden = faq.length === 0;
+
+/* ---------- 9. Visit counts ---------- */
+/* Only when statsUrl is set in config.js. Sends "a visit" or "a WhatsApp tap"
+   and which site the visitor came from (e.g. instagram.com). No cookies, nothing personal. */
+function countEvent(name, detail) {
+  if (!site.statsUrl) return;
+  try {
+    var from = document.referrer ? new URL(document.referrer).hostname : "";
+    var data = JSON.stringify({ e: name, d: detail || "", r: from });
+    navigator.sendBeacon(site.statsUrl, new Blob([data], { type: "text/plain" }));
+  } catch (error) {
+    // Counting must never break the page.
+  }
+}
+countEvent("view");
+document.addEventListener("click", function (event) {
+  var link = event.target.closest('a[href^="https://wa.me/"]');
+  if (link) countEvent("whatsapp", link.getAttribute("data-service") || "book");
+});

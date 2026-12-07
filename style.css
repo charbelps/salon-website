@@ -620,3 +620,29 @@ section { scroll-margin-top: var(--topbar-height); }
   /* Desktop visitors already have the big button; hide the floating one */
   .whatsapp-float { display: none; }
 }
+
+/* ---------- Good to know (FAQ) ---------- */
+.faq {
+  display: grid;
+  gap: 10px;
+  max-width: 720px;
+}
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+}
+.faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 24px;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; color: var(--accent); font-size: 1.25em; line-height: 1; }
+.faq-item[open] summary::after { content: "–"; }
+.faq-item p { margin: 10px 0 0; color: var(--muted); }

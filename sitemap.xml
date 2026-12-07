@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The list of pages Google should know about (this site has one page).
+     Submit it once in Google Search Console: Sitemaps → add "sitemap.xml". -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://charbelps.github.io/salon-website/</loc>
+  </url>
+</urlset>

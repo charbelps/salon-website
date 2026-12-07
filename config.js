@@ -139,5 +139,22 @@ window.SITE = {
     footerText:  "#cfc5b5",   // cream-grey footer text
     whatsapp:    "#25d366",   // WhatsApp green — floating WhatsApp button + WhatsApp contact icon
     instagram:   "#151412"    // Instagram contact icon (black instead of the rainbow)
-  }
+  },
+
+  /* ---------- 9. Good to know (FAQ) ----------
+     Short questions and answers shown above "Get in Touch".
+     Only write things that are true today; remove a line to hide it. */
+  faq: [
+    { q: "How do I book?", a: "Send us a message on WhatsApp with the service you'd like and a day that suits you. We confirm your time there." },
+    { q: "Where are you?", a: "In Sin El Fil, Beirut. Tap \"Get directions\" above for the map." },
+    { q: "Is a Russian manicure included?", a: "Yes, with every Liquid Builder and Extensions service." },
+    { q: "How much are nail designs?", a: "From $0.50 per nail, depending on the design." },
+    { q: "How can I pay?", a: "Cash or Whish." },
+    { q: "Bridal party or girls' night?", a: "Message us on WhatsApp and we'll plan it with you." }
+  ],
+
+  /* ---------- 10. Visit counts ----------
+     Counts page visits and WhatsApp taps (no cookies, nothing personal).
+     Leave empty ("") to turn it off. Charbel fills this in once the agent is live. */
+  statsUrl: ""
 };

@@ -25,14 +25,13 @@ services, prices, her work, and location, and can contact her on WhatsApp.
 - Images go in `/images`. Use simple local placeholder images for now, nothing from the internet.
 - Keep code simple and commented so a beginner can follow it.
 - Only push to GitHub when the user explicitly asks for it.
-- **Search engines are blocked for now:** `index.html` has a temporary
-  `<meta name="robots" content="noindex, nofollow">` tag so Google doesn't list the site while it
-  has placeholder content (the About photo is still a placeholder). Remove that tag
-  (and its comment block) once the real content is in — otherwise the site will never show up on Google.
+- **Search engines are allowed** (the temporary "noindex, nofollow" tag was removed on 7 Dec 2026
+  once the real number, prices and photos were in). The About photo is still a placeholder.
+  `sitemap.xml` lists the page for Google Search Console.
 - **Version number (cache busting):** `index.html` loads `style.css?v=N`, `config.js?v=N` and
   `script.js?v=N`, all with the SAME number. Every time any of these three files changes,
   increase N by 1 on all three links, so visitors' browsers load the new files instead of an
-  old saved copy. Current version: **v=6**.
+  old saved copy. Current version: **v=7**.
 
 ## File layout
 - `index.html` — page structure + SEO/social tags + structured data
@@ -40,6 +39,9 @@ services, prices, her work, and location, and can contact her on WhatsApp.
 - `style.css`  — styles (mobile-first; desktop rules in `@media (min-width: ...)` blocks)
 - `script.js`  — reads `window.SITE` and fills the page; gallery lightbox
 - `images/`    — logo, gallery photos, social preview image
+- `sitemap.xml` — the page list for Google Search Console
+- `config.js` also holds the "Good to know" questions (`faq`) and `statsUrl`, where the page sends
+  visit and WhatsApp-tap counts (no cookies, nothing personal). Empty = off.
 
 ## Phases
 - **Phase 1 (done):** one page — hero, services & prices, gallery (tap to enlarge), about,
