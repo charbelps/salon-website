@@ -27,12 +27,12 @@ services, prices, her work, and location, and can contact her on WhatsApp.
 - Only push to GitHub when the user explicitly asks for it.
 - **Search engines are blocked for now:** `index.html` has a temporary
   `<meta name="robots" content="noindex, nofollow">` tag so Google doesn't list the site while it
-  has placeholder content (phone is `961XXXXXXXX`, photos are placeholders). Remove that tag
+  has placeholder content (the About photo is still a placeholder). Remove that tag
   (and its comment block) once the real content is in — otherwise the site will never show up on Google.
 - **Version number (cache busting):** `index.html` loads `style.css?v=N`, `config.js?v=N` and
   `script.js?v=N`, all with the SAME number. Every time any of these three files changes,
   increase N by 1 on all three links, so visitors' browsers load the new files instead of an
-  old saved copy. Current version: **v=5**.
+  old saved copy. Current version: **v=6**.
 
 ## File layout
 - `index.html` — page structure + SEO/social tags + structured data

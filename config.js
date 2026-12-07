@@ -24,9 +24,9 @@ window.SITE = {
 
   /* ---------- 2. Contact ---------- */
   // Phone as people should SEE it:
-  phoneDisplay: "+961XXXXXXXX",
+  phoneDisplay: "+961 81 335 481",
   // WhatsApp number: country code + number, digits only (no +, no spaces, no leading 0)
-  whatsappNumber: "961XXXXXXXX",
+  whatsappNumber: "96181335481",
   // Message that appears pre-typed when someone taps ANY WhatsApp / Book button
   whatsappMessage: "Hi! I'd like to book an appointment.",
   // Message when someone taps a service in the price list — the service name is added at the end,
@@ -45,8 +45,8 @@ window.SITE = {
 
   /* ---------- 4. Opening hours ---------- */
   hours: [
-    { days: "Monday – Saturday", time: "8:00 AM – 6:00 PM" },
-    { days: "Sunday",            time: "Closed" }
+    { days: "Tuesday – Saturday", time: "9:00 AM – 7:00 PM" },
+    { days: "Sunday & Monday",   time: "Closed" }
   ],
 
   /* ---------- 5. Services & prices ----------
@@ -62,7 +62,6 @@ window.SITE = {
       items: [
         { name: "Regular Manicure",              price: 8,  duration: "30 min" },
         { name: "Manicure without Color",        price: 5,  duration: "30 min" },
-        { name: "Gel Color",                     price: 15, duration: "50 min" },
         { name: "Pose Mains",                    price: 5,  duration: "20 min" }
       ]
     },
@@ -89,7 +88,6 @@ window.SITE = {
       note: "Russian manicure included",
       items: [
         { name: "Full Set Gel Extensions, with gel color", price: 50, duration: "120 min" },
-        { name: "GelX",                          price: 35, duration: "75 min" },
         { name: "Refill with Gel Color",         price: 30, duration: "90 min" },
         { name: "Refill with Regular Color",     price: 25, duration: "75 min" }
       ]
@@ -98,8 +96,8 @@ window.SITE = {
       category: "Extras",
       items: [
         { name: "Nail Designs",                  price: "from 0.50 per nail", note: "Depends on the design" },
-        { name: "French",                        price: "+2" },
-        { name: "Ombre / Cat Eye",               price: "+5" },
+        { name: "French",                        price: "+1" },
+        { name: "Ombre / Cat Eye",               price: "+1" },
         { name: "Broken Nail Repair",            price: 1 }
       ]
     }
