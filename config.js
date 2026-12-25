@@ -155,6 +155,6 @@ window.SITE = {
 
   /* ---------- 10. Visit counts ----------
      Counts page visits and WhatsApp taps (no cookies, nothing personal).
-     Leave empty ("") to turn it off. Charbel fills this in once the agent is live. */
-  statsUrl: ""
+     Leave empty ("") to turn it off. The address is the salon agent on Google Cloud Run. */
+  statsUrl: "https://salon-agent-890976894913.europe-west1.run.app/api/t"
 };
